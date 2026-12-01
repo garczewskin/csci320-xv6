@@ -105,6 +105,7 @@ int             either_copyin(void *dst, int user_src, uint64 src, uint64 len);
 void            procdump(void);
 int             getfilenum(int);
 int             kgetpinfo(uint64);
+int             tester(void);
 
 // swtch.S
 void            swtch(struct context*, struct context*);

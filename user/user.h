@@ -30,6 +30,7 @@ int getfilenum(int pid);
 int getpinfo(struct pstat *);
 int setStride(int);
 int pgaccess(void *base, int npages, int *mask);
+int symlink(void);)
 
 // ulib.c
 int stat(const char *, struct stat *);

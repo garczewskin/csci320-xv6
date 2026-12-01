@@ -156,6 +156,7 @@ UPROGS=\
 	$U/_monitor\
 	$U/_pgtest\
 	$U/_usystest\
+	$U/_tester\
 
 fs.img: mkfs/mkfs README $(UPROGS)
 	mkfs/mkfs fs.img README $(UPROGS)

@@ -167,3 +167,10 @@ sys_pgaccess(void)
 
   return pgaccess(myproc()->pagetable, myproc()->sz, base, npages, maskaddr);
 }
+
+// New symlink syscall
+uint64
+sys_symlink(void)
+{
+  return 0;
+}
