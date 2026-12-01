@@ -106,6 +106,7 @@ void            procdump(void);
 int             getfilenum(int);
 int             kgetpinfo(uint64);
 int             tester(void);
+int             moretests(void);
 
 // swtch.S
 void            swtch(struct context*, struct context*);
