@@ -333,6 +333,8 @@ sys_open(void)
   struct file *f;
   struct inode *ip;
   int n;
+  char target[MAXPATH]; // <-- ADD FOR SYMLINK
+
 
   argint(1, &omode);
   if ((n = argstr(0, path, MAXPATH)) < 0)
@@ -364,11 +366,11 @@ sys_open(void)
        target[n] = '\0'; // make sure it is null terminated
        iunlockput(ip);
 
-       if ((ip = namei(target))==0); { // go get the inode
-         end_op();
-         return -1;
-       }
-       ilock(ip);  //<-- lock the new inode so we can use it
+       if ((ip = namei(target))==0) { // go get the inode
+        end_op();
+        return -1;
+      }
+      ilock(ip);  //<-- lock the new inode so we can use it
     }
 
     if (ip->type == T_DIR && omode != O_RDONLY) {
