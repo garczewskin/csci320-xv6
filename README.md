@@ -10,6 +10,7 @@ test this syscall
     - Part 1: Add `vmprint()` function
     - Part 2: Add `pgaccess()` syscall
     - Part 3: Optimize syscalls using read-only memory
+- Added a (partially functional) implemementation of symbolic links
 
 
 ### Original README
